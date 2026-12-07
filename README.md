@@ -31,7 +31,7 @@ Ensure you have **Python 3** installed on your system.
 
 ### 2. Clone the repository
 ```bash
-git clone https://github.com
+git clone https://github.com/fabiorbuilds/job-listings-scraper.git
 cd job-listings-scraper
 ```
 
